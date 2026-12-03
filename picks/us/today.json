@@ -1,5 +1,5 @@
 {
- "date": "2026-12-02",
+ "date": "2026-12-03",
  "holdings": {
   "etf-core": {
    "positions": [
@@ -11,72 +11,72 @@
     {
      "shares": 45.744,
      "ticker": "ARKW",
-     "weightPct": 6.38
+     "weightPct": 6.37
     },
     {
      "shares": 167,
      "ticker": "BOTZ",
-     "weightPct": 5.14
+     "weightPct": 5.13
     },
     {
      "shares": 18,
      "ticker": "FINX",
-     "weightPct": 0.41
+     "weightPct": 0.4
     },
     {
      "shares": 14.2144,
      "ticker": "GNOM",
-     "weightPct": 0.92
+     "weightPct": 0.91
     },
     {
      "shares": 14,
      "ticker": "GRID",
-     "weightPct": 2.24
+     "weightPct": 2.27
     },
     {
      "shares": 80.8609,
      "ticker": "ITA",
-     "weightPct": 5.83
+     "weightPct": 5.84
     },
     {
      "shares": 102,
      "ticker": "IYT",
-     "weightPct": 8.48
+     "weightPct": 8.41
     },
     {
      "shares": 61.4608,
      "ticker": "NLR",
-     "weightPct": 5.17
+     "weightPct": 5.18
     },
     {
      "shares": 31,
      "ticker": "PEJ",
-     "weightPct": 2.1
+     "weightPct": 2.08
     },
     {
      "shares": 28.5164,
      "ticker": "PHO",
-     "weightPct": 2.21
+     "weightPct": 2.18
     },
     {
      "shares": 14,
      "ticker": "QTUM",
-     "weightPct": 1.75
+     "weightPct": 1.83
     },
     {
      "shares": 97.1454,
      "ticker": "REMX",
-     "weightPct": 4.68
+     "weightPct": 4.67
     },
     {
      "shares": 194,
      "ticker": "SEA",
-     "weightPct": 3.91
+     "weightPct": 3.83
     },
     {
      "shares": 9,
      "ticker": "SMH",
-     "weightPct": 4.09
+     "weightPct": 4.14
     },
     {
      "shares": 69,
@@ -86,37 +86,37 @@
     {
      "shares": 17.1729,
      "ticker": "TIP",
-     "weightPct": 1.77
+     "weightPct": 1.75
     },
     {
      "shares": 44,
      "ticker": "UFO",
-     "weightPct": 1.75
+     "weightPct": 1.77
     },
     {
      "shares": 126.9232,
      "ticker": "WCLD",
-     "weightPct": 5.28
+     "weightPct": 5.37
     },
     {
      "shares": 25.2635,
      "ticker": "XAR",
-     "weightPct": 5.74
+     "weightPct": 5.82
     },
     {
      "shares": 20,
      "ticker": "XHB",
-     "weightPct": 2.03
+     "weightPct": 2.01
     },
     {
      "shares": 53,
      "ticker": "XLB",
-     "weightPct": 2.71
+     "weightPct": 2.7
     },
     {
      "shares": 63,
      "ticker": "XLF",
-     "weightPct": 3.57
+     "weightPct": 3.48
     },
     {
      "shares": 4,
@@ -126,47 +126,47 @@
     {
      "shares": 25,
      "ticker": "XLP",
-     "weightPct": 2.27
+     "weightPct": 2.23
     },
     {
      "shares": 7,
      "ticker": "XSD",
-     "weightPct": 2.92
+     "weightPct": 3.03
     },
     {
      "shares": 65.1463,
      "ticker": "XTN",
-     "weightPct": 6.68
+     "weightPct": 6.64
     }
    ],
-   "value": 101130.98
+   "value": 102227.8
   },
   "long-hold": {
    "positions": [
     {
      "shares": 36,
      "ticker": "AMTM",
-     "weightPct": 0.96
+     "weightPct": 0.98
     },
     {
-     "shares": 26206,
+     "shares": 39418,
      "ticker": "BIOX",
-     "weightPct": 4.91
+     "weightPct": 7.45
     },
     {
      "shares": 213,
      "ticker": "BOTZ",
-     "weightPct": 7.23
+     "weightPct": 7.27
     },
     {
      "shares": 167,
      "ticker": "CRSP",
-     "weightPct": 8.53
+     "weightPct": 8.62
     },
     {
      "shares": 84,
      "ticker": "FWONK",
-     "weightPct": 9.98
+     "weightPct": 10
     },
     {
      "shares": 4,
@@ -176,67 +176,67 @@
     {
      "shares": 36,
      "ticker": "ITA",
-     "weightPct": 2.86
+     "weightPct": 2.88
     },
     {
      "shares": 6,
      "ticker": "LEU",
-     "weightPct": 0.58
-    },
-    {
-     "shares": 5,
-     "ticker": "NVT",
-     "weightPct": 0.64
+     "weightPct": 0.6
     },
     {
      "shares": 65,
      "ticker": "SBAC",
-     "weightPct": 12.48
+     "weightPct": 12.41
     },
     {
      "shares": 3,
      "ticker": "SMH",
-     "weightPct": 1.5
+     "weightPct": 1.53
     },
     {
      "shares": 52,
      "ticker": "TJX",
-     "weightPct": 7.71
+     "weightPct": 7.77
     },
     {
-     "shares": 22,
+     "shares": 3,
      "ticker": "TSM",
-     "weightPct": 8.95
+     "weightPct": 1.23
     },
     {
      "shares": 38,
      "ticker": "UNP",
-     "weightPct": 12.54
+     "weightPct": 12.49
+    },
+    {
+     "shares": 13708,
+     "ticker": "URG",
+     "weightPct": 7.66
     },
     {
      "shares": 801,
      "ticker": "WEN",
-     "weightPct": 8.19
+     "weightPct": 8.11
     },
     {
      "shares": 98,
      "ticker": "XLF",
-     "weightPct": 6.12
+     "weightPct": 6.01
     },
     {
      "shares": 84,
      "ticker": "XLU",
-     "weightPct": 4.08
+     "weightPct": 4.06
     }
    ],
-   "value": 91840.99
+   "value": 92093.41
   },
   "single-stocks": {
    "positions": [
     {
      "shares": 36,
      "ticker": "AEP",
-     "weightPct": 5.07
+     "weightPct": 5.04
     },
     {
      "shares": 28,
@@ -244,39 +244,44 @@
      "weightPct": 0.75
     },
     {
+     "shares": 39,
+     "ticker": "AVAV",
+     "weightPct": 4.6
+    },
+    {
      "shares": 236,
      "ticker": "BEAM",
-     "weightPct": 6.88
+     "weightPct": 7.18
     },
     {
      "shares": 41525,
      "ticker": "BIOX",
-     "weightPct": 7.76
+     "weightPct": 7.78
     },
     {
      "shares": 55.2545,
      "ticker": "CRWV",
-     "weightPct": 3.17
+     "weightPct": 3.34
     },
     {
      "shares": 4476,
      "ticker": "EDIT",
-     "weightPct": 9.84
+     "weightPct": 9.64
     },
     {
      "shares": 4,
      "ticker": "FSLR",
-     "weightPct": 0.67
+     "weightPct": 0.66
     },
     {
      "shares": 68,
      "ticker": "FWONK",
-     "weightPct": 8.06
+     "weightPct": 8.02
     },
     {
      "shares": 429,
      "ticker": "GPCR",
-     "weightPct": 9.31
+     "weightPct": 9.48
     },
     {
      "shares": 2,
@@ -291,149 +296,141 @@
     {
      "shares": 516,
      "ticker": "RIVN",
-     "weightPct": 6.95
+     "weightPct": 6.83
     },
     {
      "shares": 29,
      "ticker": "RKT",
-     "weightPct": 0.49
+     "weightPct": 0.47
     },
     {
      "shares": 46.5246,
      "ticker": "SBAC",
-     "weightPct": 8.91
+     "weightPct": 8.81
     },
     {
      "shares": 52,
      "ticker": "TJX",
-     "weightPct": 7.69
+     "weightPct": 7.7
     },
     {
      "shares": 1078,
      "ticker": "TRAK",
-     "weightPct": 7.01
+     "weightPct": 6.92
     },
     {
-     "shares": 11,
+     "shares": 2,
      "ticker": "TSM",
-     "weightPct": 4.46
+     "weightPct": 0.81
     },
     {
      "shares": 28.3722,
      "ticker": "UNP",
-     "weightPct": 9.34
+     "weightPct": 9.25
     },
     {
      "shares": 2,
      "ticker": "VRT",
-     "weightPct": 0.44
+     "weightPct": 0.45
     },
     {
      "shares": 13,
      "ticker": "VVX",
-     "weightPct": 1.1
+     "weightPct": 1.13
     }
    ],
-   "value": 92083.07
+   "value": 92890.33
   },
   "suppliers": {
    "positions": [
     {
      "shares": 10,
      "ticker": "DE",
-     "weightPct": 6.08
+     "weightPct": 6.22
     },
     {
      "shares": 15,
      "ticker": "ETN",
-     "weightPct": 4.98
+     "weightPct": 5.06
     },
     {
      "shares": 22,
      "ticker": "HEI",
-     "weightPct": 7.34
+     "weightPct": 7.47
     },
     {
      "shares": 36,
      "ticker": "ILMN",
-     "weightPct": 7.39
+     "weightPct": 7.33
     },
     {
      "shares": 25,
      "ticker": "LHX",
-     "weightPct": 6.32
+     "weightPct": 6.28
     },
     {
      "shares": 66,
      "ticker": "LNN",
-     "weightPct": 6.24
+     "weightPct": 6.28
     },
     {
      "shares": 36,
      "ticker": "RTX",
-     "weightPct": 6.87
+     "weightPct": 6.91
     }
    ],
-   "value": 106359.4
+   "value": 107000.23
   }
  },
  "region": "us",
  "trades": [
   {
-   "at": "2026-12-02T17:55:32Z",
+   "at": "2026-12-03T14:40:07Z",
    "book": "long-hold",
-   "price": 13.0895,
-   "shares": 649,
+   "price": 117.4107,
+   "shares": 5,
    "side": "sell",
-   "ticker": "VG"
+   "ticker": "NVT"
   },
   {
-   "at": "2026-12-02T17:55:32Z",
+   "at": "2026-12-03T15:04:21Z",
    "book": "long-hold",
-   "price": 9.4089,
-   "shares": 801,
+   "price": 0.168,
+   "shares": 13212,
    "side": "buy",
-   "ticker": "WEN"
+   "ticker": "BIOX"
   },
   {
-   "at": "2026-12-02T17:55:32Z",
-   "book": "single-stocks",
-   "price": 46.1448,
-   "shares": 110,
+   "at": "2026-12-03T18:16:06Z",
+   "book": "long-hold",
+   "price": 376.6984,
+   "shares": 19,
    "side": "sell",
-   "ticker": "LUV"
+   "ticker": "TSM"
   },
   {
-   "at": "2026-12-02T17:55:32Z",
+   "at": "2026-12-03T18:16:06Z",
    "book": "single-stocks",
-   "price": 26.8707,
-   "shares": 236,
-   "side": "buy",
-   "ticker": "BEAM"
-  },
-  {
-   "at": "2026-12-02T17:55:32Z",
-   "book": "single-stocks",
-   "price": 6.0226,
-   "shares": 634,
-   "side": "buy",
-   "ticker": "TRAK"
-  },
-  {
-   "at": "2026-12-02T17:55:32Z",
-   "book": "single-stocks",
-   "price": 13.0895,
-   "shares": 461,
+   "price": 376.6984,
+   "shares": 9,
    "side": "sell",
-   "ticker": "VG"
+   "ticker": "TSM"
   },
   {
-   "at": "2026-12-02T17:55:32Z",
-   "book": "suppliers",
-   "price": 203.1544,
-   "shares": 36,
+   "at": "2026-12-03T18:16:19Z",
+   "book": "long-hold",
+   "price": 0.517,
+   "shares": 13708,
    "side": "buy",
-   "ticker": "RTX"
+   "ticker": "URG"
+  },
+  {
+   "at": "2026-12-03T18:16:19Z",
+   "book": "single-stocks",
+   "price": 109.7237,
+   "shares": 39,
+   "side": "buy",
+   "ticker": "AVAV"
   }
  ]
 }

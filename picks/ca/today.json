@@ -1,95 +1,95 @@
 {
- "date": "2026-12-02",
+ "date": "2026-12-03",
  "holdings": {
   "etf-core": {
    "positions": [
     {
      "shares": 581,
      "ticker": "HLIT.TO",
-     "weightPct": 8.4
+     "weightPct": 8.36
     },
     {
      "shares": 173,
      "ticker": "XGI.TO",
-     "weightPct": 12.29
+     "weightPct": 12.35
     },
     {
      "shares": 140,
      "ticker": "XIT.TO",
-     "weightPct": 11.56
+     "weightPct": 11.51
     },
     {
      "shares": 259,
      "ticker": "XMA.TO",
-     "weightPct": 11.07
+     "weightPct": 11.38
     },
     {
      "shares": 86,
      "ticker": "XUT.TO",
-     "weightPct": 3.52
+     "weightPct": 3.55
     },
     {
      "shares": 990,
      "ticker": "ZFL.TO",
-     "weightPct": 11.91
+     "weightPct": 11.82
     },
     {
      "shares": 202,
      "ticker": "ZGI.TO",
-     "weightPct": 12.89
+     "weightPct": 12.79
     }
    ],
-   "value": 95336.81
+   "value": 95786.92
   },
   "long-hold": {
    "positions": [
     {
      "shares": 17041,
      "ticker": "RCK.V",
-     "weightPct": 9.35
+     "weightPct": 9.64
     },
     {
      "shares": 224,
      "ticker": "XGI.TO",
-     "weightPct": 16
+     "weightPct": 16.04
     },
     {
      "shares": 29,
      "ticker": "XIT.TO",
-     "weightPct": 2.41
+     "weightPct": 2.39
     },
     {
      "shares": 1128,
      "ticker": "XIU.TO",
-     "weightPct": 62.89
+     "weightPct": 62.53
     },
     {
      "shares": 85,
      "ticker": "XMA.TO",
-     "weightPct": 3.65
+     "weightPct": 3.75
     },
     {
      "shares": 56,
      "ticker": "ZGI.TO",
-     "weightPct": 3.59
+     "weightPct": 3.56
     }
    ],
-   "value": 94822.22
+   "value": 95499.57
   },
   "single-stocks": {
    "positions": [
     {
      "shares": 100,
      "ticker": "EQB.TO",
-     "weightPct": 11.94
+     "weightPct": 12.36
     },
     {
      "shares": 18258,
      "ticker": "RCK.V",
-     "weightPct": 9.82
+     "weightPct": 10.11
     }
    ],
-   "value": 96658.07
+   "value": 97530.23
   },
   "suppliers": {
    "positions": [],
@@ -97,22 +97,5 @@
   }
  },
  "region": "ca",
- "trades": [
-  {
-   "at": "2026-12-02T18:00:52Z",
-   "book": "etf-core",
-   "price": 11.4869,
-   "shares": 990,
-   "side": "buy",
-   "ticker": "ZFL.TO"
-  },
-  {
-   "at": "2026-12-02T18:00:52Z",
-   "book": "single-stocks",
-   "price": 115.5345,
-   "shares": 100,
-   "side": "buy",
-   "ticker": "EQB.TO"
-  }
- ]
+ "trades": []
 }
