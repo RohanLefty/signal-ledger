@@ -1,0 +1,14 @@
+{
+ "chainLines": {
+  "chain/ca.jsonl": "{\"chainHash\":\"0d2f8c87efb483dd1313a330881ffcea295969b6e4e99ba73fb62314b24cad1a\",\"date\":\"2026-12-04\",\"events\":2,\"prevHash\":\"0a62d33ff0f083a141d2b676f77d4681aa9a01555dff7ac14e77c1ba2ae18298\",\"recordHash\":\"1f0bcd124b5901f9f5f792534841e7918a1980a45932fea8fabc08c47fb54c17\",\"themes\":0}",
+  "chain/us.jsonl": "{\"chainHash\":\"ffff3a396b57fb18a57e03c486ee98f32f74bcd45e85574d7f2fc41ebd19d9fa\",\"date\":\"2026-12-04\",\"events\":56,\"prevHash\":\"77343f0edfa1a7e736e5a37bbc8dafd643cadad61e338d78c1271e72acfce006\",\"recordHash\":\"e6c324766a2462e6850afc438a70e36f8ca91dcd97e08f1c49368856dc2a0ee2\",\"themes\":0}"
+ },
+ "date": "2026-12-04",
+ "files": {
+  "chain/ca.jsonl": "7a409910a5483a4b7c5cb2b47280eab60d8608ad4c3ecea2b5616274302d2f9a",
+  "chain/us.jsonl": "9c95c62c2cec07a599f4d05da07496f6e6acc0cdb67178892ab9b391eecc4806",
+  "picks/ca/2026-12-04.json": "d8bd4e4e9e32316a0c777e85758862fe6d173241e812af9e522cecc408e6ac0a",
+  "picks/us/2026-12-04.json": "06248dd861a19a73bb67fb645c7ded23f2b0ce879c0fa596f1c36d92fa7dcbfb"
+ },
+ "prev": "5d9dc77c74b1c0dff0c16b584c30e5eec1af38cf775d4e36b978bff1f2e2d657"
+}
