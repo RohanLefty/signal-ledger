@@ -1,0 +1,121 @@
+{
+ "date": "2026-12-09",
+ "holdings": {
+  "etf-core": {
+   "positions": [
+    {
+     "shares": 581,
+     "ticker": "HLIT.TO",
+     "weightPct": 8.37
+    },
+    {
+     "shares": 173,
+     "ticker": "XGI.TO",
+     "weightPct": 12.09
+    },
+    {
+     "shares": 140,
+     "ticker": "XIT.TO",
+     "weightPct": 11.43
+    },
+    {
+     "shares": 259,
+     "ticker": "XMA.TO",
+     "weightPct": 11.35
+    },
+    {
+     "shares": 86,
+     "ticker": "XUT.TO",
+     "weightPct": 3.57
+    },
+    {
+     "shares": 202,
+     "ticker": "ZGI.TO",
+     "weightPct": 12.89
+    }
+   ],
+   "value": 95762.92
+  },
+  "long-hold": {
+   "positions": [
+    {
+     "shares": 17041,
+     "ticker": "RCK.V",
+     "weightPct": 9.16
+    },
+    {
+     "shares": 224,
+     "ticker": "XGI.TO",
+     "weightPct": 15.8
+    },
+    {
+     "shares": 29,
+     "ticker": "XIT.TO",
+     "weightPct": 2.39
+    },
+    {
+     "shares": 1128,
+     "ticker": "XIU.TO",
+     "weightPct": 63.17
+    },
+    {
+     "shares": 85,
+     "ticker": "XMA.TO",
+     "weightPct": 3.76
+    },
+    {
+     "shares": 56,
+     "ticker": "ZGI.TO",
+     "weightPct": 3.61
+    }
+   ],
+   "value": 94885.93
+  },
+  "single-stocks": {
+   "positions": [
+    {
+     "shares": 3699,
+     "ticker": "PNG.V",
+     "weightPct": 11.89
+    },
+    {
+     "shares": 18258,
+     "ticker": "RCK.V",
+     "weightPct": 9.65
+    }
+   ],
+   "value": 96465.65
+  },
+  "suppliers": {
+   "positions": [],
+   "value": 97135.77
+  }
+ },
+ "region": "ca",
+ "trades": [
+  {
+   "at": "2026-12-09T15:52:43Z",
+   "book": "etf-core",
+   "price": 11.6826,
+   "shares": 990,
+   "side": "sell",
+   "ticker": "ZFL.TO"
+  },
+  {
+   "at": "2026-12-09T15:52:43Z",
+   "book": "single-stocks",
+   "price": 3.1233,
+   "shares": 3699,
+   "side": "buy",
+   "ticker": "PNG.V"
+  },
+  {
+   "at": "2026-12-09T15:52:43Z",
+   "book": "single-stocks",
+   "price": 116.5742,
+   "shares": 100,
+   "side": "sell",
+   "ticker": "EQB.TO"
+  }
+ ]
+}
