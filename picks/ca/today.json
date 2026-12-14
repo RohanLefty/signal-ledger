@@ -1,6 +1,23 @@
 {
- "date": "2026-12-12",
+ "date": "2026-12-14",
  "holdings": {},
  "region": "ca",
- "trades": []
+ "trades": [
+  {
+   "at": "2026-12-14T16:30:32Z",
+   "book": "etf-core",
+   "price": 88.0036,
+   "shares": 129,
+   "side": "buy",
+   "ticker": "XFN.TO"
+  },
+  {
+   "at": "2026-12-14T16:30:32Z",
+   "book": "single-stocks",
+   "price": 147.8782,
+   "shares": 78,
+   "side": "buy",
+   "ticker": "CM.TO"
+  }
+ ]
 }
