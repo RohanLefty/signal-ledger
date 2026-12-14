@@ -1,6 +1,106 @@
 {
  "date": "2026-12-14",
- "holdings": {},
+ "holdings": {
+  "etf-core": {
+   "positions": [
+    {
+     "shares": 581,
+     "ticker": "HLIT.TO",
+     "weightPct": 8.47
+    },
+    {
+     "shares": 129,
+     "ticker": "XFN.TO",
+     "weightPct": 11.94
+    },
+    {
+     "shares": 173,
+     "ticker": "XGI.TO",
+     "weightPct": 12.04
+    },
+    {
+     "shares": 140,
+     "ticker": "XIT.TO",
+     "weightPct": 11.58
+    },
+    {
+     "shares": 259,
+     "ticker": "XMA.TO",
+     "weightPct": 10.8
+    },
+    {
+     "shares": 86,
+     "ticker": "XUT.TO",
+     "weightPct": 3.67
+    },
+    {
+     "shares": 202,
+     "ticker": "ZGI.TO",
+     "weightPct": 12.68
+    }
+   ],
+   "value": 94546.62
+  },
+  "long-hold": {
+   "positions": [
+    {
+     "shares": 17041,
+     "ticker": "RCK.V",
+     "weightPct": 9.22
+    },
+    {
+     "shares": 224,
+     "ticker": "XGI.TO",
+     "weightPct": 15.96
+    },
+    {
+     "shares": 29,
+     "ticker": "XIT.TO",
+     "weightPct": 2.45
+    },
+    {
+     "shares": 1128,
+     "ticker": "XIU.TO",
+     "weightPct": 62.97
+    },
+    {
+     "shares": 85,
+     "ticker": "XMA.TO",
+     "weightPct": 3.63
+    },
+    {
+     "shares": 56,
+     "ticker": "ZGI.TO",
+     "weightPct": 3.6
+    }
+   ],
+   "value": 92393.61
+  },
+  "single-stocks": {
+   "positions": [
+    {
+     "shares": 59,
+     "ticker": "CM.TO",
+     "weightPct": 9.03
+    },
+    {
+     "shares": 3699,
+     "ticker": "PNG.V",
+     "weightPct": 11.85
+    },
+    {
+     "shares": 18258,
+     "ticker": "RCK.V",
+     "weightPct": 9.49
+    }
+   ],
+   "value": 96153.52
+  },
+  "suppliers": {
+   "positions": [],
+   "value": 97135.77
+  }
+ },
  "region": "ca",
  "trades": [
   {
@@ -17,6 +117,14 @@
    "price": 147.8782,
    "shares": 78,
    "side": "buy",
+   "ticker": "CM.TO"
+  },
+  {
+   "at": "2026-12-14T18:01:35Z",
+   "book": "single-stocks",
+   "price": 147.1022,
+   "shares": 19,
+   "side": "sell",
    "ticker": "CM.TO"
   }
  ]
