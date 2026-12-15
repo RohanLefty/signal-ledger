@@ -1,0 +1,454 @@
+{
+ "date": "2026-12-14",
+ "holdings": {
+  "etf-core": {
+   "positions": [
+    {
+     "shares": 208,
+     "ticker": "ARKG",
+     "weightPct": 9.2
+    },
+    {
+     "shares": 45.744,
+     "ticker": "ARKW",
+     "weightPct": 6.42
+    },
+    {
+     "shares": 167,
+     "ticker": "BOTZ",
+     "weightPct": 5.16
+    },
+    {
+     "shares": 18,
+     "ticker": "FINX",
+     "weightPct": 0.4
+    },
+    {
+     "shares": 14.2144,
+     "ticker": "GNOM",
+     "weightPct": 0.92
+    },
+    {
+     "shares": 14,
+     "ticker": "GRID",
+     "weightPct": 2.22
+    },
+    {
+     "shares": 80.8609,
+     "ticker": "ITA",
+     "weightPct": 6.14
+    },
+    {
+     "shares": 102,
+     "ticker": "IYT",
+     "weightPct": 8.4
+    },
+    {
+     "shares": 61.4608,
+     "ticker": "NLR",
+     "weightPct": 5.09
+    },
+    {
+     "shares": 31,
+     "ticker": "PEJ",
+     "weightPct": 2.24
+    },
+    {
+     "shares": 28.5164,
+     "ticker": "PHO",
+     "weightPct": 2.25
+    },
+    {
+     "shares": 14,
+     "ticker": "QTUM",
+     "weightPct": 1.79
+    },
+    {
+     "shares": 97.1454,
+     "ticker": "REMX",
+     "weightPct": 4.49
+    },
+    {
+     "shares": 194,
+     "ticker": "SEA",
+     "weightPct": 3.94
+    },
+    {
+     "shares": 9,
+     "ticker": "SMH",
+     "weightPct": 3.98
+    },
+    {
+     "shares": 69,
+     "ticker": "SRVR",
+     "weightPct": 1.93
+    },
+    {
+     "shares": 17.1729,
+     "ticker": "TIP",
+     "weightPct": 1.89
+    },
+    {
+     "shares": 44,
+     "ticker": "UFO",
+     "weightPct": 1.8
+    },
+    {
+     "shares": 126.9232,
+     "ticker": "WCLD",
+     "weightPct": 5.39
+    },
+    {
+     "shares": 25.2635,
+     "ticker": "XAR",
+     "weightPct": 6.09
+    },
+    {
+     "shares": 20,
+     "ticker": "XHB",
+     "weightPct": 2.07
+    },
+    {
+     "shares": 53,
+     "ticker": "XLB",
+     "weightPct": 2.73
+    },
+    {
+     "shares": 63,
+     "ticker": "XLF",
+     "weightPct": 3.54
+    },
+    {
+     "shares": 4,
+     "ticker": "XLI",
+     "weightPct": 0.68
+    },
+    {
+     "shares": 25,
+     "ticker": "XLP",
+     "weightPct": 2.33
+    },
+    {
+     "shares": 7,
+     "ticker": "XSD",
+     "weightPct": 2.93
+    },
+    {
+     "shares": 65.1463,
+     "ticker": "XTN",
+     "weightPct": 6.66
+    }
+   ],
+   "value": 95813.66
+  },
+  "long-hold": {
+   "positions": [
+    {
+     "shares": 51,
+     "ticker": "AVAV",
+     "weightPct": 7.65
+    },
+    {
+     "shares": 39418,
+     "ticker": "BIOX",
+     "weightPct": 7.38
+    },
+    {
+     "shares": 213,
+     "ticker": "BOTZ",
+     "weightPct": 7.26
+    },
+    {
+     "shares": 167,
+     "ticker": "CRSP",
+     "weightPct": 7.74
+    },
+    {
+     "shares": 8,
+     "ticker": "FWONK",
+     "weightPct": 1.02
+    },
+    {
+     "shares": 38,
+     "ticker": "GPCR",
+     "weightPct": 0.91
+    },
+    {
+     "shares": 4,
+     "ticker": "ILMN",
+     "weightPct": 0.94
+    },
+    {
+     "shares": 36,
+     "ticker": "ITA",
+     "weightPct": 3.01
+    },
+    {
+     "shares": 6,
+     "ticker": "LEU",
+     "weightPct": 0.49
+    },
+    {
+     "shares": 37,
+     "ticker": "OKTA",
+     "weightPct": 8.44
+    },
+    {
+     "shares": 65,
+     "ticker": "SBAC",
+     "weightPct": 13.44
+    },
+    {
+     "shares": 3,
+     "ticker": "SMH",
+     "weightPct": 1.46
+    },
+    {
+     "shares": 52,
+     "ticker": "TJX",
+     "weightPct": 8.3
+    },
+    {
+     "shares": 3,
+     "ticker": "TSM",
+     "weightPct": 1.13
+    },
+    {
+     "shares": 38,
+     "ticker": "UNP",
+     "weightPct": 12.39
+    },
+    {
+     "shares": 801,
+     "ticker": "WEN",
+     "weightPct": 8.87
+    },
+    {
+     "shares": 98,
+     "ticker": "XLF",
+     "weightPct": 6.07
+    },
+    {
+     "shares": 84,
+     "ticker": "XLU",
+     "weightPct": 4.08
+    }
+   ],
+   "value": 86955.02
+  },
+  "single-stocks": {
+   "positions": [
+    {
+     "shares": 36,
+     "ticker": "AEP",
+     "weightPct": 4.98
+    },
+    {
+     "shares": 39,
+     "ticker": "AVAV",
+     "weightPct": 5.73
+    },
+    {
+     "shares": 236,
+     "ticker": "BEAM",
+     "weightPct": 7.3
+    },
+    {
+     "shares": 135,
+     "ticker": "CRSP",
+     "weightPct": 6.14
+    },
+    {
+     "shares": 55.2545,
+     "ticker": "CRWV",
+     "weightPct": 2.54
+    },
+    {
+     "shares": 707,
+     "ticker": "CTVA",
+     "weightPct": 6.17
+    },
+    {
+     "shares": 7,
+     "ticker": "FWONK",
+     "weightPct": 0.88
+    },
+    {
+     "shares": 41,
+     "ticker": "GPCR",
+     "weightPct": 0.97
+    },
+    {
+     "shares": 2,
+     "ticker": "ILMN",
+     "weightPct": 0.46
+    },
+    {
+     "shares": 15,
+     "ticker": "KNSL",
+     "weightPct": 6.71
+    },
+    {
+     "shares": 12,
+     "ticker": "LUV",
+     "weightPct": 0.58
+    },
+    {
+     "shares": 179,
+     "ticker": "MPB",
+     "weightPct": 6.15
+    },
+    {
+     "shares": 20,
+     "ticker": "OKTA",
+     "weightPct": 4.47
+    },
+    {
+     "shares": 516,
+     "ticker": "RIVN",
+     "weightPct": 6.91
+    },
+    {
+     "shares": 29,
+     "ticker": "RKT",
+     "weightPct": 0.51
+    },
+    {
+     "shares": 46.5246,
+     "ticker": "SBAC",
+     "weightPct": 9.43
+    },
+    {
+     "shares": 52,
+     "ticker": "TJX",
+     "weightPct": 8.14
+    },
+    {
+     "shares": 2,
+     "ticker": "TSM",
+     "weightPct": 0.74
+    },
+    {
+     "shares": 28.3722,
+     "ticker": "UNP",
+     "weightPct": 9.07
+    },
+    {
+     "shares": 13,
+     "ticker": "VVX",
+     "weightPct": 1.11
+    },
+    {
+     "shares": 548,
+     "ticker": "WEN",
+     "weightPct": 5.95
+    },
+    {
+     "shares": 154,
+     "ticker": "ZIM",
+     "weightPct": 5.5
+    }
+   ],
+   "value": 88697.98
+  },
+  "suppliers": {
+   "positions": [
+    {
+     "shares": 10,
+     "ticker": "DE",
+     "weightPct": 5.95
+    },
+    {
+     "shares": 15,
+     "ticker": "ETN",
+     "weightPct": 4.61
+    },
+    {
+     "shares": 22,
+     "ticker": "HEI",
+     "weightPct": 7.68
+    },
+    {
+     "shares": 36,
+     "ticker": "ILMN",
+     "weightPct": 7.02
+    },
+    {
+     "shares": 25,
+     "ticker": "LHX",
+     "weightPct": 6.32
+    },
+    {
+     "shares": 66,
+     "ticker": "LNN",
+     "weightPct": 5.84
+    },
+    {
+     "shares": 36,
+     "ticker": "RTX",
+     "weightPct": 7.06
+    }
+   ],
+   "value": 104638.36
+  }
+ },
+ "region": "us",
+ "trades": [
+  {
+   "at": "2026-12-14T16:27:22Z",
+   "book": "single-stocks",
+   "price": 5.9475,
+   "shares": 1078,
+   "side": "sell",
+   "ticker": "TRAK"
+  },
+  {
+   "at": "2026-12-14T16:27:22Z",
+   "book": "single-stocks",
+   "price": 40.7362,
+   "shares": 135,
+   "side": "buy",
+   "ticker": "CRSP"
+  },
+  {
+   "at": "2026-12-14T16:27:22Z",
+   "book": "single-stocks",
+   "price": 200.6803,
+   "shares": 20,
+   "side": "buy",
+   "ticker": "OKTA"
+  },
+  {
+   "at": "2026-12-14T16:27:22Z",
+   "book": "single-stocks",
+   "price": 30.6539,
+   "shares": 179,
+   "side": "buy",
+   "ticker": "MPB"
+  },
+  {
+   "at": "2026-12-14T16:27:22Z",
+   "book": "single-stocks",
+   "price": 7.7909,
+   "shares": 707,
+   "side": "buy",
+   "ticker": "CTVA"
+  },
+  {
+   "at": "2026-12-14T16:27:22Z",
+   "book": "single-stocks",
+   "price": 1.7012,
+   "shares": 4476,
+   "side": "sell",
+   "ticker": "EDIT"
+  },
+  {
+   "at": "2026-12-14T16:27:22Z",
+   "book": "single-stocks",
+   "price": 0.1588,
+   "shares": 41525,
+   "side": "sell",
+   "ticker": "BIOX"
+  }
+ ]
+}
