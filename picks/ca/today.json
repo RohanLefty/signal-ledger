@@ -2,5 +2,14 @@
  "date": "2026-12-15",
  "holdings": {},
  "region": "ca",
- "trades": []
+ "trades": [
+  {
+   "at": "2026-12-15T15:43:26Z",
+   "book": "single-stocks",
+   "price": 1.6636,
+   "shares": 6901,
+   "side": "buy",
+   "ticker": "UCU.V"
+  }
+ ]
 }
