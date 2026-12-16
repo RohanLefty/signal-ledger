@@ -1,0 +1,128 @@
+{
+ "date": "2026-12-15",
+ "holdings": {
+  "etf-core": {
+   "positions": [
+    {
+     "shares": 581,
+     "ticker": "HLIT.TO",
+     "weightPct": 8.46
+    },
+    {
+     "shares": 129,
+     "ticker": "XFN.TO",
+     "weightPct": 11.78
+    },
+    {
+     "shares": 173,
+     "ticker": "XGI.TO",
+     "weightPct": 11.96
+    },
+    {
+     "shares": 140,
+     "ticker": "XIT.TO",
+     "weightPct": 11.75
+    },
+    {
+     "shares": 259,
+     "ticker": "XMA.TO",
+     "weightPct": 10.84
+    },
+    {
+     "shares": 86,
+     "ticker": "XUT.TO",
+     "weightPct": 3.64
+    },
+    {
+     "shares": 202,
+     "ticker": "ZGI.TO",
+     "weightPct": 12.82
+    }
+   ],
+   "value": 94749.84
+  },
+  "long-hold": {
+   "positions": [
+    {
+     "shares": 17041,
+     "ticker": "RCK.V",
+     "weightPct": 9.25
+    },
+    {
+     "shares": 224,
+     "ticker": "XGI.TO",
+     "weightPct": 15.93
+    },
+    {
+     "shares": 29,
+     "ticker": "XIT.TO",
+     "weightPct": 2.5
+    },
+    {
+     "shares": 1128,
+     "ticker": "XIU.TO",
+     "weightPct": 62.81
+    },
+    {
+     "shares": 85,
+     "ticker": "XMA.TO",
+     "weightPct": 3.66
+    },
+    {
+     "shares": 56,
+     "ticker": "ZGI.TO",
+     "weightPct": 3.66
+    }
+   ],
+   "value": 92070.38
+  },
+  "single-stocks": {
+   "positions": [
+    {
+     "shares": 59,
+     "ticker": "CM.TO",
+     "weightPct": 8.89
+    },
+    {
+     "shares": 3699,
+     "ticker": "PNG.V",
+     "weightPct": 11.83
+    },
+    {
+     "shares": 18258,
+     "ticker": "RCK.V",
+     "weightPct": 9.51
+    },
+    {
+     "shares": 5176,
+     "ticker": "UCU.V",
+     "weightPct": 9.06
+    }
+   ],
+   "value": 96002.44
+  },
+  "suppliers": {
+   "positions": [],
+   "value": 97135.77
+  }
+ },
+ "region": "ca",
+ "trades": [
+  {
+   "at": "2026-12-15T15:43:26Z",
+   "book": "single-stocks",
+   "price": 1.6636,
+   "shares": 6901,
+   "side": "buy",
+   "ticker": "UCU.V"
+  },
+  {
+   "at": "2026-12-15T18:01:39Z",
+   "book": "single-stocks",
+   "price": 1.6781,
+   "shares": 1725,
+   "side": "sell",
+   "ticker": "UCU.V"
+  }
+ ]
+}
