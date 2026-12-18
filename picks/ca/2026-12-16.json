@@ -1,0 +1,126 @@
+{
+ "date": "2026-12-16",
+ "holdings": {
+  "etf-core": {
+   "positions": [
+    {
+     "shares": 581,
+     "ticker": "HLIT.TO",
+     "weightPct": 8.5
+    },
+    {
+     "shares": 129,
+     "ticker": "XFN.TO",
+     "weightPct": 11.91
+    },
+    {
+     "shares": 173,
+     "ticker": "XGI.TO",
+     "weightPct": 11.87
+    },
+    {
+     "shares": 140,
+     "ticker": "XIT.TO",
+     "weightPct": 11.75
+    },
+    {
+     "shares": 259,
+     "ticker": "XMA.TO",
+     "weightPct": 10.75
+    },
+    {
+     "shares": 86,
+     "ticker": "XUT.TO",
+     "weightPct": 3.64
+    },
+    {
+     "shares": 202,
+     "ticker": "ZGI.TO",
+     "weightPct": 12.68
+    }
+   ],
+   "value": 94281.01
+  },
+  "long-hold": {
+   "positions": [
+    {
+     "shares": 17041,
+     "ticker": "RCK.V",
+     "weightPct": 8.35
+    },
+    {
+     "shares": 224,
+     "ticker": "XGI.TO",
+     "weightPct": 15.97
+    },
+    {
+     "shares": 29,
+     "ticker": "XIT.TO",
+     "weightPct": 2.53
+    },
+    {
+     "shares": 1128,
+     "ticker": "XIU.TO",
+     "weightPct": 63.62
+    },
+    {
+     "shares": 85,
+     "ticker": "XMA.TO",
+     "weightPct": 3.67
+    },
+    {
+     "shares": 56,
+     "ticker": "ZGI.TO",
+     "weightPct": 3.65
+    }
+   ],
+   "value": 90771.91
+  },
+  "single-stocks": {
+   "positions": [
+    {
+     "shares": 59,
+     "ticker": "CM.TO",
+     "weightPct": 9.09
+    },
+    {
+     "shares": 3699,
+     "ticker": "PNG.V",
+     "weightPct": 11.99
+    },
+    {
+     "shares": 18258,
+     "ticker": "RCK.V",
+     "weightPct": 8.55
+    },
+    {
+     "shares": 5176,
+     "ticker": "UCU.V",
+     "weightPct": 9.04
+    }
+   ],
+   "value": 95034.97
+  },
+  "suppliers": {
+   "positions": [
+    {
+     "shares": 3032,
+     "ticker": "PNG.V",
+     "weightPct": 9.6
+    }
+   ],
+   "value": 97247.76
+  }
+ },
+ "region": "ca",
+ "trades": [
+  {
+   "at": "2026-12-16T16:32:24Z",
+   "book": "suppliers",
+   "price": 3.0331,
+   "shares": 3032,
+   "side": "buy",
+   "ticker": "PNG.V"
+  }
+ ]
+}
