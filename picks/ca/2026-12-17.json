@@ -1,0 +1,134 @@
+{
+ "date": "2026-12-17",
+ "holdings": {
+  "etf-core": {
+   "positions": [
+    {
+     "shares": 581,
+     "ticker": "HLIT.TO",
+     "weightPct": 8.44
+    },
+    {
+     "shares": 129,
+     "ticker": "XFN.TO",
+     "weightPct": 11.97
+    },
+    {
+     "shares": 173,
+     "ticker": "XGI.TO",
+     "weightPct": 11.83
+    },
+    {
+     "shares": 140,
+     "ticker": "XIT.TO",
+     "weightPct": 11.91
+    },
+    {
+     "shares": 259,
+     "ticker": "XMA.TO",
+     "weightPct": 10.94
+    },
+    {
+     "shares": 86,
+     "ticker": "XUT.TO",
+     "weightPct": 3.58
+    },
+    {
+     "shares": 202,
+     "ticker": "ZGI.TO",
+     "weightPct": 12.63
+    }
+   ],
+   "value": 94928.64
+  },
+  "long-hold": {
+   "positions": [
+    {
+     "shares": 17041,
+     "ticker": "RCK.V",
+     "weightPct": 8.72
+    },
+    {
+     "shares": 224,
+     "ticker": "XGI.TO",
+     "weightPct": 15.83
+    },
+    {
+     "shares": 29,
+     "ticker": "XIT.TO",
+     "weightPct": 2.55
+    },
+    {
+     "shares": 1128,
+     "ticker": "XIU.TO",
+     "weightPct": 63.4
+    },
+    {
+     "shares": 85,
+     "ticker": "XMA.TO",
+     "weightPct": 3.71
+    },
+    {
+     "shares": 56,
+     "ticker": "ZGI.TO",
+     "weightPct": 3.62
+    }
+   ],
+   "value": 91877.14
+  },
+  "single-stocks": {
+   "positions": [
+    {
+     "shares": 59,
+     "ticker": "CM.TO",
+     "weightPct": 9.03
+    },
+    {
+     "shares": 2775,
+     "ticker": "PNG.V",
+     "weightPct": 9.16
+    },
+    {
+     "shares": 18258,
+     "ticker": "RCK.V",
+     "weightPct": 8.88
+    },
+    {
+     "shares": 5176,
+     "ticker": "UCU.V",
+     "weightPct": 9.59
+    }
+   ],
+   "value": 96651.43
+  },
+  "suppliers": {
+   "positions": [
+    {
+     "shares": 2274,
+     "ticker": "PNG.V",
+     "weightPct": 7.43
+    }
+   ],
+   "value": 97571.63
+  }
+ },
+ "region": "ca",
+ "trades": [
+  {
+   "at": "2026-12-17T18:02:09Z",
+   "book": "single-stocks",
+   "price": 3.1872,
+   "shares": 924,
+   "side": "sell",
+   "ticker": "PNG.V"
+  },
+  {
+   "at": "2026-12-17T18:02:09Z",
+   "book": "suppliers",
+   "price": 3.1873,
+   "shares": 758,
+   "side": "sell",
+   "ticker": "PNG.V"
+  }
+ ]
+}
