@@ -1,0 +1,122 @@
+{
+ "date": "2026-12-29",
+ "holdings": {
+  "etf-core": {
+   "positions": [
+    {
+     "shares": 581,
+     "ticker": "HLIT.TO",
+     "weightPct": 8.3
+    },
+    {
+     "shares": 129,
+     "ticker": "XFN.TO",
+     "weightPct": 12.05
+    },
+    {
+     "shares": 173,
+     "ticker": "XGI.TO",
+     "weightPct": 12.29
+    },
+    {
+     "shares": 140,
+     "ticker": "XIT.TO",
+     "weightPct": 11.82
+    },
+    {
+     "shares": 259,
+     "ticker": "XMA.TO",
+     "weightPct": 10.69
+    },
+    {
+     "shares": 86,
+     "ticker": "XUT.TO",
+     "weightPct": 3.64
+    },
+    {
+     "shares": 202,
+     "ticker": "ZGI.TO",
+     "weightPct": 13
+    }
+   ],
+   "value": 96585.79
+  },
+  "long-hold": {
+   "positions": [
+    {
+     "shares": 17041,
+     "ticker": "RCK.V",
+     "weightPct": 6.95
+    },
+    {
+     "shares": 224,
+     "ticker": "XGI.TO",
+     "weightPct": 16.5
+    },
+    {
+     "shares": 29,
+     "ticker": "XIT.TO",
+     "weightPct": 2.54
+    },
+    {
+     "shares": 1128,
+     "ticker": "XIU.TO",
+     "weightPct": 64.48
+    },
+    {
+     "shares": 85,
+     "ticker": "XMA.TO",
+     "weightPct": 3.64
+    },
+    {
+     "shares": 56,
+     "ticker": "ZGI.TO",
+     "weightPct": 3.74
+    }
+   ],
+   "value": 93154.65
+  },
+  "single-stocks": {
+   "positions": [
+    {
+     "shares": 59,
+     "ticker": "CM.TO",
+     "weightPct": 8.89
+    },
+    {
+     "shares": 625,
+     "ticker": "MATR.TO",
+     "weightPct": 11.74
+    },
+    {
+     "shares": 2775,
+     "ticker": "PNG.V",
+     "weightPct": 9.29
+    },
+    {
+     "shares": 18258,
+     "ticker": "RCK.V",
+     "weightPct": 7
+    },
+    {
+     "shares": 5176,
+     "ticker": "UCU.V",
+     "weightPct": 13.21
+    }
+   ],
+   "value": 99145.27
+  },
+  "suppliers": {
+   "positions": [
+    {
+     "shares": 2274,
+     "ticker": "PNG.V",
+     "weightPct": 7.71
+    }
+   ],
+   "value": 97867.25
+  }
+ },
+ "region": "ca",
+ "trades": []
+}
