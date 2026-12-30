@@ -27,3 +27,13 @@ ots verify -d $(sha256sum manifests/<date>.json | cut -d' ' -f1) proofs/<date>.<
 A day is published once it has ended. Days before the first commit were published
 retroactively; their timestamps prove existence from the first commit onward, not
 from the day itself.
+
+## Corrections
+
+**Correction, 2026-12-30**
+
+1. At least 232 sales were left out because they were stored without a share count.
+2. The daily theme count was too low. It used the date of each theme's oldest signal, so it counted 59 of 315 US themes and 5 of 107 Canadian themes.
+3. Two values for 2026-11-04 were too low because a share split was not applied. `etf-core` was published as 99,480.64 and should be 103,305.36. `long-hold` was published as 92,315.98 and should be 94,019.47.
+
+From the next published day, sales with no share count are listed and marked, and themes are counted from the day they were detected.
